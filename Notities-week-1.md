@@ -23,7 +23,9 @@ Een gebruiker kan (tijdelijk) beperkt zijn in zijn/haar motoriek. Ook dit is een
 * Internetsnelheid
 Als door een slechte internetverbinding een de CSS en/of javascript niet ingeladen kunnen worden, moet de gebruiker alsnog de taak kunnen uitvoeren waarvoor die gekomen is.
 
-Progressive enhancement is een totaal pakket dat tegenwoordig een website nog speciaal maakt, terwijl het idealiter eigenlijk de norm zou moeten zijn van het web.
+Progressive enhancement is een totaal pakket dat tegenwoordig een website nog speciaal maakt, terwijl het idealiter eigenlijk de norm zou moeten zijn van het web. Dit zegt W3C, een organisatie die vergevorderd is als het gaat om toegankelijkheid van het web, over wat PE is: "You start by establishing a basic level of user experience that all browsers will be able to provide when rendering your web site, but you also build in more advanced functionality that will automatically be available to browsers that can use it."
+
+- [W3C over PE](https://www.w3.org/wiki/Graceful_degradation_versus_progressive_enhancement)
 
 ### Hoe kun je testen of een website progressive enhanced is?
 
