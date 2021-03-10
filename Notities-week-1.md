@@ -7,3 +7,23 @@
 * Basic layout moet goed zijn
 * Tab interfaces zijn slecht
 * Unprogressive none enhancement: soms is een enhancement geen enhancement
+
+### Wat zouden metaforen voor PE kunnen zijn?
+* Electrische fiets: als de accu leeg is kun je nog steeds fietsen
+
+## Wat is progressive enhancement? (in eigen woorden)
+Progressive enhancement zorgt ervoor dat een website/app toegankelijk is voor iedereen, in elke situatie. Het past zich aan aan de omstandigheden en vangen eventuele (tijdelijke) beperkingen van de gebruiker robuust op.
+Er zijn hier volgens mij 4 punten erg belangrijk in:
+* Browser
+De browser bevat verschillende features. Veel browsers zijn niet hetzelfde: zo bevatten sommige bepaalde features wél, en andere juist niet. Als je progressive enhancement goed uitvoert, houd je rekening met deze verschillen en gebruik je in CSS bijvoorbeeld de @supports query, en voor je Javascript bijvoorbeeld 'type="module"' voor moderne browsers.
+* Visuele beperkingen
+Je mag er niet van uitgaan dat je gebruiker alles goed ziet, of de website überhaupt kan zien. Ten eerste zorg je voor goed contrast, en ten tweede zorg je ervoor dat je HTML zo is opgebouwd dat een screenreader daar met gemak logisch doorheen kan gaan.
+* Lichamelijke beperkingen
+Een gebruiker kan (tijdelijk) beperkt zijn in zijn/haar motoriek. Ook dit is een reden om de website werkend te maken via alleen het toetsenbord.
+* Internetsnelheid
+Als door een slechte internetverbinding een de CSS en/of javascript niet ingeladen kunnen worden, moet de gebruiker alsnog de taak kunnen uitvoeren waarvoor die gekomen is.
+
+Progressive enhancement is een totaal pakket dat tegenwoordig een website nog speciaal maakt, terwijl het idealiter eigenlijk de norm zou moeten zijn van het web.
+
+### Hoe kun je testen of een website progressive enhanced is?
+
