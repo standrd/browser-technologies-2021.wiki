@@ -33,4 +33,15 @@ Aaron Gustafson beschrijft 3 lagen waarnaar gekeken moet worden als het gaat om 
 - [W3C over PE](https://www.w3.org/wiki/Graceful_degradation_versus_progressive_enhancement)
 
 ### Hoe kun je testen of een website progressive enhanced is?
+Je kunt een website testen op progressive enhancement, door stukje bij beetje dingen uit te schakelen.
+1. **Allereerst de CSS weghalen door dit in de head te verwijderen:**
 
+![delete css](https://i.imgur.com/3AMvnzr.png)
+
+Kun je nog steeds de belangrijke taak uitvoeren die je kwam doen, ondanks dat de CSS weg is?
+
+2. **Javascript verwijderen op dezelfde manier:** kun je nog steeds dat formulier versturen? Is de slideshow nu scrollable, of kom je erachter dat deze alleen werkt mbv Javascript?
+
+3. **Website laden met een slechte internetverbinding:** worden de belangrijke dingen eerst geladen?
+4. **Bekijk de website op verschillende browsers:** werken bepaalde dingen alleen op bepaalde browsers?
+5. **Bekijk de website op een mobiel apparaat:** zijn de juiste concessies gemaakt? Is wat je ziet datgene wat je zou verwachten op een kleiner scherm?
