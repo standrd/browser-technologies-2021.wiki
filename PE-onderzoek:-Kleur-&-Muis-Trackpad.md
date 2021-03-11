@@ -36,6 +36,17 @@ Hier is kleur essentieel om te begrijpen welke de gouden, zilveren en bronzen me
 
 ### binance.com
 #### Kleurenblindheid
+**Rood - Groen kleurenblindheid:**
+
+![rood-groen kleurenblind binance](https://i.imgur.com/I4j8JSO.png)
+
+De kleuren rood & groen zijn heel erg belangrijk om stijging of daling van koersen snel in de gaten te hebben. Binance heeft bij de dagelijkse verandering wel een + of een - neergezet, dus voor iemand die kleurenblind is is het mogelijk om dit te gebruiken.
+
+**Totale kleurenblindheid:**
+
+![Totale kleurenblindheid binance](https://i.imgur.com/4lDWBvN.png)
+
+In dit geval is het voor iemand die totaal kleurenblind is hetzelfde geval als de rood-groen kleurenblinden: de + en - voor de daily change kunnen helpen om het doel toch te behalen.
 
 #### Operating system
 
