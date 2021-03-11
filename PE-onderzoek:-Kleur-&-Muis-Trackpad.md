@@ -8,11 +8,12 @@ Voor muis/trackpad zal het rechtlijniger zijn: als deze niet werken, zal het toe
 Voor dit onderzoek ga ik de volgende sites analyseren:
 * [stackoverflow.com](https://stackoverflow.com/)
 * [binance.com](https://www.binance.com/)
+* [Cafe 't Centrum](https://www.centrumdeweere.nl/)
 
 ## Kleur
-Om kleuren te analyseren, ga ik verschillende stappen testen op iedere site:
-* Kleurenblindheid (rood/groen, blauw/geel & alle vormen) met behulp [van deze site](https://www.toptal.com/designers/colorfilter/)
-* Operating system (Windows vs. Linux)
+Om kleuren te analyseren, ga ik kleurenblindheid (rood/groen, blauw/geel & alle vormen) testen met behulp [van deze site](https://www.toptal.com/designers/colorfilter/) en extension voor Chrome: RGBlind.
+
+![rgblind](https://i.imgur.com/3iMQUhy.png)
 
 ### stackoverflow.com
 #### Kleurenblindheid
@@ -32,8 +33,6 @@ Ook voor mensen die totaal kleurenblind zijn, is stackoverflow toegankelijk. Het
 
 Hier is kleur essentieel om te begrijpen welke de gouden, zilveren en bronzen medaille voorstelt.
 
-#### Operating system
-
 ### binance.com
 #### Kleurenblindheid
 **Rood - Groen kleurenblindheid:**
@@ -48,7 +47,24 @@ De kleuren rood & groen zijn heel erg belangrijk om stijging of daling van koers
 
 In dit geval is het voor iemand die totaal kleurenblind is hetzelfde geval als de rood-groen kleurenblinden: de + en - voor de daily change kunnen helpen om het doel toch te behalen.
 
-#### Operating system
+### centrumdeweere.nl
+Normale view:
+
+![normaal](https://i.imgur.com/GYybYlQ.jpg)
+
+#### Kleurenblindheid
+**Rood - Groen kleurenblindheid:**
+
+![rood-groen kleurenblind centrum](https://i.imgur.com/iAcKpZT.jpg)
+
+Menu valt weg doordat de accentkleur bijna hetzelfde wordt als de afbeelding die daar achter staat. Het contrast is bij sommige afbeeldingen normaal ook al niet zo sterk. Voor kleurenblinden wordt dit nadeel dan nog eens extra versterkt.
+
+**Totale kleurenblindheid:**
+
+![Totale kleurenblindheid centrum](https://i.imgur.com/tAA4Wny.png)
+
+Aan de rechterkant van deze afbeelding, zie je dat het geselecteerde menu item helemaal niet meer te zien is. Voor 100% kleurenblinden is dit het geval op deze website.
+
 
 ## Muis/trackpad
 Om het ontbreken van muis of trackpad te testen, ga ik per site een doel opzetten die ik wil bereiken door alleen met mijn toetsenbord te navigeren.
@@ -74,3 +90,5 @@ Op [deze](https://www.binance.com/en/trade/BTC_USDT?layout=basic) pagina van Bin
 Tot mijn verbazing ging dit erg gemakkelijk. Mijn doel was veel sneller bereikt dan bij het voorbeeld van stackoverflow. Binance heeft duidelijk nagedacht wat de belangrijkste flow is in de website. 2 tabjes in de site en ik was bij het formulier waar ik wilde zijn:
 
 ![binance](https://im2.ezgif.com/tmp/ezgif-2-e30ca20de49a.gif)
+
+### centrumdeweere.nl
