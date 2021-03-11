@@ -54,5 +54,6 @@ In dit geval is het voor iemand die totaal kleurenblind is hetzelfde geval als d
 Om het ontbreken van muis of trackpad te testen, ga ik per site een doel opzetten die ik wil bereiken door alleen met mijn toetsenbord te navigeren.
 
 ### stackoverflow.com
+Op [deze](https://stackoverflow.com/questions/39837289/simple-issue-with-typescript-and-vscode) Stackoverflow post, is mijn doel om het antwoord op de vraag te bereiken met het toetsenbord.
 
 ### binance.com
