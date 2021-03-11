@@ -97,3 +97,8 @@ Ik kom vaak alleen op de website van het café om de menukaart van tevoren te be
 ![no states](https://im7.ezgif.com/tmp/ezgif-7-649a1d697855.gif)
 
 Ik had geen idee waar ik op de website was. Er was geen enkele state / manier om te zien waar ik was. Ik weet dat ik links onderin kan kijken naar de link, maar dat zou niet nodig mogen zijn. Hier is duidelijk nog veel te winnen op het gebied van CSS states.
+
+## Conclusie
+
+De twee grote sites, Binance en Stackoverflow, hebben hun kleurgebruik en toetsenbord navigatie goed in de hand. Vooral Binance sprong er voor mij uit wat betreft toetsenbord navigatie. Dit komt wellicht ook doordat het eigenlijk maar 1 hoofdtaak heeft: crypto kopen of verkopen.
+De website van een lokaal café bij mij in de buurt was duidelijk de minste. Er is niet goed genoeg gekeken naar contrast, en voor de toetsenbord navigatie ontbraken hover states, waardoor ik niet wist waar op de pagina ik bezig was.
