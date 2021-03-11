@@ -54,6 +54,18 @@ In dit geval is het voor iemand die totaal kleurenblind is hetzelfde geval als d
 Om het ontbreken van muis of trackpad te testen, ga ik per site een doel opzetten die ik wil bereiken door alleen met mijn toetsenbord te navigeren.
 
 ### stackoverflow.com
-Op [deze](https://stackoverflow.com/questions/39837289/simple-issue-with-typescript-and-vscode) Stackoverflow post, is mijn doel om het antwoord op de vraag te bereiken met het toetsenbord.
+Op [deze](https://stackoverflow.com/questions/39837289/simple-issue-with-typescript-and-vscode) Stackoverflow post, is mijn doel om het antwoord op de vraag te bereiken met het toetsenbord en het antwoord te upvoten.
+
+![nav](https://i.imgur.com/sTAaIP0.png)
+
+Allereerst begon ik te tabben, en doorliep ik de gehele nav bar. Toen hoopte ik terecht te komen in de content, maar kwam ik terecht in de sidenav:
+
+![side-nav](https://i.imgur.com/QPKvhXH.png)
+
+Na deze te doorlopen kwam ik dan wel in de main content. Hier was heel fijn doorheen te tabben, en uiteindelijk kwam ik ook erg gemakkelijk bij de upvote button terecht. Door op enter te klikken, kon ik de post upvoten:
+
+![stackoverflow upvote](https://im2.ezgif.com/tmp/ezgif-2-e7fd984b7dde.gif)
+
+Op de manier kon ik vrijwel alles gebruiken: welliswaar niet heel prettig in gebruik, maar het lukte wel.
 
 ### binance.com
