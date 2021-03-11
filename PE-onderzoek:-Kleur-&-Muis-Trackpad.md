@@ -92,3 +92,8 @@ Tot mijn verbazing ging dit erg gemakkelijk. Mijn doel was veel sneller bereikt 
 ![binance](https://im2.ezgif.com/tmp/ezgif-2-e30ca20de49a.gif)
 
 ### centrumdeweere.nl
+Ik kom vaak alleen op de website van het café om de menukaart van tevoren te bekijken. Dit ga ik nu proberen te doen met alleen mijn toetsenbord.
+
+![no states](https://im7.ezgif.com/tmp/ezgif-7-649a1d697855.gif)
+
+Ik had geen idee waar ik op de website was. Er was geen enkele state / manier om te zien waar ik was. Ik weet dat ik links onderin kan kijken naar de link, maar dat zou niet nodig mogen zijn. Hier is duidelijk nog veel te winnen op het gebied van CSS states.
