@@ -6,22 +6,31 @@ Voor muis/trackpad zal het rechtlijniger zijn: als deze niet werken, zal het toe
 
 ### Sites
 Voor dit onderzoek ga ik de volgende sites analyseren:
-* [nu.nl](https://www.nu.nl/) 
 * [stackoverflow.com](https://stackoverflow.com/)
 * [binance.com](https://www.binance.com/)
 
 ## Kleur
 Om kleuren te analyseren, ga ik verschillende stappen testen op iedere site:
 * Kleurenblindheid (rood/groen, blauw/geel & alle vormen) met behulp [van deze site](https://www.toptal.com/designers/colorfilter/)
-* Operating system (Windows vs Linux)
-
-### nu.nl
-#### Kleurenblindheid
-
-#### Operating system
+* Operating system (Windows vs. Linux)
 
 ### stackoverflow.com
 #### Kleurenblindheid
+**Rood - Groen kleurenblindheid:**
+
+![rood-groen stackoverflow](https://i.imgur.com/C0fhxcL.png)
+
+Voor de content van de website, is onderscheid tussen rood/groen niet erg van belang op Stackoverflow. Je ziet dat de contrasten goed behouden blijven, en dat is het belangrijkste in dit geval.
+
+**Totale kleurenblindheid:**
+
+![Totale kleurenblindheid stackoverflow](https://i.imgur.com/evz0b7c.png)
+
+Ook voor mensen die totaal kleurenblind zijn, is stackoverflow toegankelijk. Het enige waar niet goed over is nagedacht is dit onderdeel:
+
+![achievement](https://i.imgur.com/jgaC6Mo.png)
+
+Hier is kleur essentieel om te begrijpen welke de gouden, zilveren en bronzen medaille voorstelt.
 
 #### Operating system
 
@@ -32,8 +41,6 @@ Om kleuren te analyseren, ga ik verschillende stappen testen op iedere site:
 
 ## Muis/trackpad
 Om het ontbreken van muis of trackpad te testen, ga ik per site een doel opzetten die ik wil bereiken door alleen met mijn toetsenbord te navigeren.
-
-### nu.nl
 
 ### stackoverflow.com
 
