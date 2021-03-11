@@ -66,6 +66,11 @@ Na deze te doorlopen kwam ik dan wel in de main content. Hier was heel fijn door
 
 ![stackoverflow upvote](https://im2.ezgif.com/tmp/ezgif-2-e7fd984b7dde.gif)
 
-Op de manier kon ik vrijwel alles gebruiken: welliswaar niet heel prettig in gebruik, maar het lukte wel.
+Op de manier kon ik vrijwel alles gebruiken: weliswaar niet heel prettig in gebruik, maar het lukte wel.
 
 ### binance.com
+Op [deze](https://www.binance.com/en/trade/BTC_USDT?layout=basic) pagina van Binance, waar je dingen kunt kopen en verkopen, wil ik zien of het mogelijk is om te kopen door alleen mijn toetsenbord te gebruiken.
+
+Tot mijn verbazing ging dit erg gemakkelijk. Mijn doel was veel sneller bereikt dan bij het voorbeeld van stackoverflow. Binance heeft duidelijk nagedacht wat de belangrijkste flow is in de website. 2 tabjes in de site en ik was bij het formulier waar ik wilde zijn:
+
+![binance](https://im2.ezgif.com/tmp/ezgif-2-e30ca20de49a.gif)
