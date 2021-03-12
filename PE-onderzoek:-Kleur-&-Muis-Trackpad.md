@@ -80,7 +80,7 @@ Allereerst begon ik te tabben, en doorliep ik de gehele nav bar. Toen hoopte ik 
 
 Na deze te doorlopen kwam ik dan wel in de main content. Hier was heel fijn doorheen te tabben, en uiteindelijk kwam ik ook erg gemakkelijk bij de upvote button terecht. Door op enter te klikken, kon ik de post upvoten:
 
-![stackoverflow upvote](https://im2.ezgif.com/tmp/ezgif-2-e7fd984b7dde.gif)
+![stackoverflow upvote](https://media0.giphy.com/media/K2YMESVAYtJrtipiLB/giphy.gif)
 
 Op de manier kon ik vrijwel alles gebruiken: weliswaar niet heel prettig in gebruik, maar het lukte wel.
 
@@ -89,12 +89,12 @@ Op [deze](https://www.binance.com/en/trade/BTC_USDT?layout=basic) pagina van Bin
 
 Tot mijn verbazing ging dit erg gemakkelijk. Mijn doel was veel sneller bereikt dan bij het voorbeeld van stackoverflow. Binance heeft duidelijk nagedacht wat de belangrijkste flow is in de website. 2 tabjes in de site en ik was bij het formulier waar ik wilde zijn:
 
-![binance](https://im2.ezgif.com/tmp/ezgif-2-e30ca20de49a.gif)
+![binance](https://media2.giphy.com/media/VkKBp3I4yN71CVlZMg/giphy.gif)
 
 ### centrumdeweere.nl
 Ik kom vaak alleen op de website van het café om de menukaart van tevoren te bekijken. Dit ga ik nu proberen te doen met alleen mijn toetsenbord.
 
-![no states](https://im7.ezgif.com/tmp/ezgif-7-649a1d697855.gif)
+![no states](https://media1.giphy.com/media/xgaWw1cGwaxUUwkMfb/giphy.gif)
 
 Ik had geen idee waar ik op de website was. Er was geen enkele state / manier om te zien waar ik was. Ik weet dat ik links onderin kan kijken naar de link, maar dat zou niet nodig mogen zijn. Hier is duidelijk nog veel te winnen op het gebied van CSS states.
 
