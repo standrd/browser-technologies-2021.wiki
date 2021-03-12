@@ -50,5 +50,10 @@ Ik had geen idee waar ik op de website was. Er was geen enkele state / manier om
 De twee grote sites, Binance en Stackoverflow, hebben hun kleurgebruik en toetsenbord navigatie goed in de hand. Vooral Binance sprong er voor mij uit wat betreft toetsenbord navigatie. Dit komt wellicht ook doordat het eigenlijk maar 1 hoofdtaak heeft: crypto kopen of verkopen.
 De website van een lokaal café bij mij in de buurt was duidelijk de minste. Voor de toetsenbord navigatie ontbraken hover states, waardoor ik niet wist waar op de pagina ik bezig was.
 
+## Wat is erg belangrijk om op te lossen?
+* Skip to content link
+* Outline/selection states
+* Belangrijkste taak moet snel te bereiken zijn
+
 ### Bronnen
 * [Keyboard Accessibility](https://webaim.org/techniques/keyboard/)
