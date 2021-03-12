@@ -6,6 +6,11 @@ Voor dit onderzoek ga ik de volgende sites analyseren:
 * [binance.com](https://www.binance.com/)
 * [Cafe 't Centrum](https://www.centrumdeweere.nl/)
 
+### Wat zijn problemen die voorkomen als een website niet goed toetsenbord toegankelijk is?
+* Als elementen geen outline meer krijgen als je er naartoe tabt, kun je niet weten waar op de pagina je bent
+* Als de navigatie door de pagina niet op de goede volgerde staat, is het lastig te komen waar je wilt komen
+* Geen 'skip to main content' bij een lange navigatie kan vervelend zijn
+
 Om het ontbreken van muis of trackpad te testen, ga ik per site een doel opzetten die ik wil bereiken door alleen met mijn toetsenbord te navigeren.
 
 ### stackoverflow.com
@@ -22,6 +27,8 @@ Na deze te doorlopen kwam ik dan wel in de main content. Hier was heel fijn door
 ![stackoverflow upvote](https://media0.giphy.com/media/K2YMESVAYtJrtipiLB/giphy.gif)
 
 Op de manier kon ik vrijwel alles gebruiken: weliswaar niet heel prettig in gebruik, maar het lukte wel.
+
+* Het zou handig zijn als er bij stackoverflow een 'skip to content' link zou zijn aan het begin
 
 ### binance.com
 Op [deze](https://www.binance.com/en/trade/BTC_USDT?layout=basic) pagina van Binance, waar je dingen kunt kopen en verkopen, wil ik zien of het mogelijk is om te kopen door alleen mijn toetsenbord te gebruiken.
@@ -40,3 +47,6 @@ Ik had geen idee waar ik op de website was. Er was geen enkele state / manier om
 ## Conclusie
 De twee grote sites, Binance en Stackoverflow, hebben hun kleurgebruik en toetsenbord navigatie goed in de hand. Vooral Binance sprong er voor mij uit wat betreft toetsenbord navigatie. Dit komt wellicht ook doordat het eigenlijk maar 1 hoofdtaak heeft: crypto kopen of verkopen.
 De website van een lokaal café bij mij in de buurt was duidelijk de minste. Voor de toetsenbord navigatie ontbraken hover states, waardoor ik niet wist waar op de pagina ik bezig was.
+
+### Bronnen
+* [Keyboard Accessibility](https://webaim.org/techniques/keyboard/)
