@@ -28,7 +28,7 @@ Ook voor mensen die totaal kleurenblind zijn, is stackoverflow toegankelijk. Het
 
 ![achievement](https://i.imgur.com/jgaC6Mo.png)
 
-Hier is kleur essentieel om te begrijpen welke de gouden, zilveren en bronzen medaille voorstelt.
+Hier is kleur essentieel om te begrijpen welke de gouden, zilveren en bronzen medaille voorstelt. Zij zouden hier ook een 1, 2 en 3 neer kunnen zetten in de cirkel.
 
 #### Contrast
 Het contrast van het deel waar related posts staan met het aantal upvotes, is niet volgens WCAG standaarden:
@@ -69,6 +69,9 @@ Aan de rechterkant van deze afbeelding, zie je dat het geselecteerde menu item h
 #### Contrast
 Het menu heeft alleen voldoende contrast als deze minimaal 18pt tekstgrootte zou hebben. Dit is wel het geval, maar bij sommige plaatjes is het contrast nog minder, dus zal dit ook niet voldoen aan WCAG standaarden.
 ![wcag](https://i.imgur.com/hVUg2Vd.png)
+
+* Achter het menu zou het best een solide kleur kunnen zitten die voor een duidelijk contrast zorgt
+* Hover/select states moeten duidelijk zichtbaar zijn
 
 ## Conclusie
 Voor Binance geldt dat er duidelijk is gelet op kleurgebruik, omdat zij naast een kleur vaak ook een icoon (denk aan + of - voor prijs daling of stijging) gebruiken. Voor Stackoverflow was over het algemeen de site vriendelijk voor mensen die kleurenblind zijn, maar in de details kan het beter. De site van mijn lokale restaurant is duidelijk niet bedacht op mensen die kleurenblind zijn: states zijn niet duidelijk aangegeven en dingen vallen weg tegen de achtergrond.
