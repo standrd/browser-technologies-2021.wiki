@@ -44,6 +44,8 @@ Ik kom vaak alleen op de website van het café om de menukaart van tevoren te be
 
 Ik had geen idee waar ik op de website was. Er was geen enkele state / manier om te zien waar ik was. Ik weet dat ik links onderin kan kijken naar de link, maar dat zou niet nodig mogen zijn. Hier is duidelijk nog veel te winnen op het gebied van CSS states.
 
+* CSS hover/select states en outlines zijn er niet om weggelaten te worden!
+
 ## Conclusie
 De twee grote sites, Binance en Stackoverflow, hebben hun kleurgebruik en toetsenbord navigatie goed in de hand. Vooral Binance sprong er voor mij uit wat betreft toetsenbord navigatie. Dit komt wellicht ook doordat het eigenlijk maar 1 hoofdtaak heeft: crypto kopen of verkopen.
 De website van een lokaal café bij mij in de buurt was duidelijk de minste. Voor de toetsenbord navigatie ontbraken hover states, waardoor ik niet wist waar op de pagina ik bezig was.
