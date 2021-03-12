@@ -1,6 +1,6 @@
 # Kleur
 
-Kleur is zoals PPK zei een erg ingewikkeld onderwerp als het gaat om progressive enhancement. Het heeft veel aspecten, zoals kleurenblindheid, operating system en techniek om kleur te renderen (CMYK, HSL, RGB).
+Kleur is zoals Peter Paul zei een erg ingewikkeld onderwerp als het gaat om progressive enhancement. Het heeft veel aspecten, zoals kleurenblindheid, operating system en techniek om kleur te renderen (CMYK, HSL, RGB).
 
 ### Sites
 Voor dit onderzoek ga ik de volgende sites analyseren:
