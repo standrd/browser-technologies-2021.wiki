@@ -76,6 +76,10 @@ Het menu heeft alleen voldoende contrast als deze minimaal 18pt tekstgrootte zou
 ## Conclusie
 Voor Binance geldt dat er duidelijk is gelet op kleurgebruik, omdat zij naast een kleur vaak ook een icoon (denk aan + of - voor prijs daling of stijging) gebruiken. Voor Stackoverflow was over het algemeen de site vriendelijk voor mensen die kleurenblind zijn, maar in de details kan het beter. De site van mijn lokale restaurant is duidelijk niet bedacht op mensen die kleurenblind zijn: states zijn niet duidelijk aangegeven en dingen vallen weg tegen de achtergrond.
 
+## Wat is erg belangrijk om op te lossen?
+* Hover/select states moeten duidelijk zichtbaar zijn
+* Als kleur bepalend is om iets te begrijpen, zorg voor een alternatief
+
 ### Bronnen
 * [Toptal colorblind checker](https://www.toptal.com/designers/colorfilter/)
 * [Contrast checker WCAG](https://contrastchecker.com/)
