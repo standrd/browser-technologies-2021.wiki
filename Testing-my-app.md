@@ -50,5 +50,10 @@ I will test my app in different browsers on different devices. To test it, I wil
 
 ### Mobile: iOS / Safari
 #### 1. Create an album
+<img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/ios-safari/1-create.gif?raw=true" height="400"/>
+
 #### 2. Sort/reorder images
+<img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/ios-safari/2-reorder.gif?raw=true" height="400"/>
+
 #### 3. View images in a carousel/slideshow
+<img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/ios-safari/3-carousel.gif?raw=true" height="400"/>
