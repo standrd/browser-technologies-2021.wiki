@@ -57,3 +57,26 @@ I will test my app in different browsers on different devices. To test it, I wil
 
 #### 3. View images in a carousel/slideshow
 <img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/ios-safari/3-carousel.gif?raw=true" height="400"/>
+
+## Disabling core browser features: JS & CSS
+In this step, I will try to achieve the same goals as above, while disabling some core browser functionalities.
+
+### Disabling Javascript
+#### 1. Create an album
+<img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/no-js/1-create.gif?raw=true" height="400"/>
+
+#### 2. Sort/reorder images
+<img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/no-js/2-reorder.gif?raw=true" height="400"/>
+
+#### 3. View images in a carousel/slideshow
+<img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/no-js/3-carousel.gif?raw=true" height="400"/>
+
+### Disabling Javascript & CSS
+#### 1. Create an album
+<img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/no-css/1-create.gif?raw=true" height="400"/>
+
+#### 2. Sort/reorder images
+<img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/no-css/2-reorder.gif?raw=true" height="400"/>
+
+#### 3. View images in a carousel/slideshow
+<img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/no-css/3-carousel.gif?raw=true" height="400"/>
