@@ -10,6 +10,24 @@ The accessibility with keyboard to build a photo album from scratch is good. As 
 ### Editing an existing album
 <img src="https://github.com/StanBankras/browser-technologies-2021/blob/master/img/accessible/keyboard-2.gif?raw=true" height="400"/>
 
+## Color contrast
+Contrast in colors is important for accessibility. Not only color blind or people with weakened vision, but for everyone. You might be watching your screen in bright sunlight.
+
+### Buttons
+![button contrast](https://github.com/StanBankras/browser-technologies-2021/blob/master/img/accessible/color/buttons.png?raw=true)
+
+My buttons are not scoring perfect results in the [contrastchecker](https://contrastchecker.com/) test. They do meet the minimum level, and the button font size is bigger than regular text, which helps for accessibility.
+
+### Headings
+![heading contrast](https://github.com/StanBankras/browser-technologies-2021/blob/master/img/accessible/color/headings.png?raw=true)
+
+The background of my website is white, while my headings are quite dark. This helps them stand out and most likely be read first as a user enters the page.
+
+### Disabled states
+![disabled contrast](https://github.com/StanBankras/browser-technologies-2021/blob/master/img/accessible/color/disabled.png?raw=true)
+
+I often see disabled states with 2 very close greys, however, in bright sunlight or with slightly worse vision, they go unnoticed. I used close to black for my text, and a light grey: there is clearly a good contrast.
+
 ## Testing different browsers & devices
 I will test my app in different browsers on different devices. To test it, I will define 3 different goals and try to achieve them on all different devices.
 
